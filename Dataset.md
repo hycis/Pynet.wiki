@@ -3,9 +3,9 @@
 
 <p>The dataset class provides the interface for feeding the data into the model, it allows loading of small dataset altogether into the memory, or loading blocks of large dataset. The dataset module also allows the addition of noise and preprocessing.</p>
 <dl class="class">
-<dt id="model.Model">
-<em class="property">class </em><tt class="descclassname">model.Model</tt><big>(</big><em>input_dim</em>, <em>rand_seed=None</em><big>)</big></dt>
-<dd><p>An interface for the MLP and the autoencoder class</p>
+<dt id="dataset.SingleBlock">
+<em class="property">class </em><tt class="descclassname">dataset.SingleBlock</tt><big>(</big><em>X=None</em>, <em>y=None</em>, <em>train_valid_test_ratio=None</em>, <em>preprocessor=None</em>, <em>noise=None</em>, <em>batch_size=None</em>, <em>num_batches=None</em>, <em>iter_class="SequentialSubsetIterator"</em>, <em>rng=None</em>, <em>log=None</em><big>)</big></dt>
+<dd><p>SingleBlock is the interface for small dataset that can be loaded all into memory for training</p>
 
 <tbody valign="top">
 <tr class="field-odd field"><th class="field-name">Parameters:</th><td class="field-body"><p class="first"><strong>input_dim</strong> : int</p>
